@@ -47,6 +47,9 @@ Live: [Tally](https://tally-issac.vercel.app/) · [DCF Valuation Model](https://
 
 ## Everywhere Else
 
-* Portfolio and writing: [issac-ip.com](https://www.issac-ip.com/)
-* Coach Dream It Real Youth Council
-* Fellow at The Opportunity Network
+<p align="center">
+<a href="https://www.issac-ip.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="world/tile-web-dark.svg"><img src="world/tile-web-light.svg" alt="Portfolio and writing: issac-ip.com" width="24%"></picture></a>
+<a href="https://www.linkedin.com/in/issacip1/"><picture><source media="(prefers-color-scheme: dark)" srcset="world/tile-li-dark.svg"><img src="world/tile-li-light.svg" alt="LinkedIn: issacip1" width="24%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="world/tile-dir-dark.svg"><img src="world/tile-dir-light.svg" alt="Coach, Dream It Real Youth Council" width="24%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="world/tile-opp-dark.svg"><img src="world/tile-opp-light.svg" alt="Fellow, The Opportunity Network" width="24%"></picture>
+</p>

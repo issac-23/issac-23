@@ -34,3 +34,22 @@ ${lines.map((l, i) => `<text x="24" y="${100 + i * 0}" opacity="0"/>`).join('').
 <text x="28" y="108" ${M} font-size="11" letter-spacing="2" fill="${t.sub}">BUILDS WITH</text>${chip(skills, 116, 28)}
 <text x="28" y="164" ${M} font-size="11" letter-spacing="2" fill="${t.sub}">OFF THE CLOCK</text>${chip(life, 172, 28)}</svg>`);
 }
+
+// "Everywhere else" tiles
+const tiles = [
+  ['web', 'Portfolio', 'issac-ip.com', 'link', ['#e9e2f6', '#b7a7d8'], 'M-9-6h18v12h-18zM-5-2h10v4h-10z'],
+  ['li', 'LinkedIn', 'issacip1', 'link', ['#e4f6e2', '#9ed59a'], 'M-8-8h4v16h-4zM-1-2h4v10h-4zM5-2h4v10h-4z'],
+  ['dir', 'Dream It Real', 'Coach, Youth Council', 'role', ['#fff2d9', '#f0ca85'], 'M-9-5h18l-9 12z'],
+  ['opp', 'The Opportunity Network', 'Fellow', 'role', ['#ffe9f1', '#f2aec8'], 'M0-9l3 6 6 1-4 5 1 6-6-3-6 3 1-6-4-5 6-1z'],
+];
+for (const n of ['dark', 'light']) {
+  const t = T[n];
+  for (const [id, title, sub, kind, face, glyph] of tiles) {
+    fs.writeFileSync(`world/tile-${id}-${n}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" width="216" height="92" viewBox="0 0 216 92" role="img" aria-label="${title}: ${sub}"><style>.bob{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-3px)}}</style><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${t.bg1}"/><stop offset="1" stop-color="${t.bg2}"/></linearGradient><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${face[0]}"/><stop offset="1" stop-color="${face[1]}"/></linearGradient></defs>
+<rect x="1.5" y="1.5" width="213" height="89" rx="14" fill="url(#bg)" stroke="${t.edge}" stroke-width="3"/>
+<g transform="translate(40 46)"><g class="bob"><rect x="-24" y="-24" width="48" height="48" rx="10" fill="url(#f)" stroke="${t.edge}" stroke-width="2"/><path d="${glyph}" transform="scale(.9)" fill="#0e4155" fill-opacity=".75" fill-rule="evenodd"/></g></g>
+<text x="76" y="${title.length > 14 ? 40 : 44}" ${F} font-size="${title.length > 14 ? 13 : 16}" font-weight="800" fill="${t.ink}">${title.length > 14 ? 'The Opportunity' : title}</text>
+${title.length > 14 ? `<text x="76" y="56" ${F} font-size="13" font-weight="800" fill="${t.ink}">Network</text><text x="76" y="74" ${M} font-size="11" fill="${t.sub}">${sub}</text>` : `<text x="76" y="64" ${M} font-size="11" fill="${t.sub}">${sub.replace('Coach, Youth Council', 'Coach').replace(/^/, '')}</text>`}
+${id === 'dir' ? `<text x="76" y="78" ${M} font-size="11" fill="${t.sub}">Youth Council</text>` : ''}</svg>`);
+  }
+}
