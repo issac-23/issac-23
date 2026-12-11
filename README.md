@@ -1,4 +1,18 @@
-# Hi there, I'm Issac Ip
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="world/banner-dark.svg">
+  <img src="world/banner-light.svg" alt="Issac Ip, CS and Economics at Northeastern, as a pixel-world level" width="100%">
+</picture>
+
+<div align="center">
+
+[issac-ip.com](https://www.issac-ip.com) · [LinkedIn](https://www.linkedin.com/in/issacip1/) · [GitHub](https://github.com/issac-23)
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="world/hud-dark.svg">
+  <img src="world/hud-light.svg" alt="Contributions, public repos and followers" width="100%">
+</picture>
 
 ## About Me
 
@@ -25,6 +39,26 @@ I'm a Computer Science and Economics student at Northeastern University ('29), b
 * Uses market data from Yahoo Finance.
 * Built with Python and Streamlit.
 
+### More
+
+- **[Personal site](https://github.com/issac-23/portfolio)** ([live](https://www.issac-ip.com)): a Nintendo DSi home menu with a plain view, live Spotify data, and layout shift held under 0.01 and covered by Playwright.
+- **[drift](https://github.com/issac-23/drift)**: a floating to-do orb for Windows, with a Claude connector for adding tasks from chat.
+- **[tend](https://github.com/issac-23/tend)**: a local-first habit tracker PWA with a weekly reflection chat.
+
+## Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="world/pipes-dark.svg">
+  <img src="world/pipes-light.svg" alt="Repos using each language: JavaScript, CSS, TypeScript, HTML, Python, PowerShell, PLpgSQL" width="100%">
+</picture>
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="world/terrain-dark.svg">
+  <img src="world/terrain-light.svg" alt="Contribution terrain: one column of blocks per week" width="100%">
+</picture>
+
 ## Outside of Coding and School
 
 * Playing soccer and volleyball
@@ -36,7 +70,3 @@ I'm a Computer Science and Economics student at Northeastern University ('29), b
 * Portfolio and writing: [issac-ip.com](https://www.issac-ip.com/)
 * Coach Dream It Real Youth Council
 * Fellow at The Opportunity Network
-
-## Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=issac-23&layout=compact&theme=dark&langs_count=6&size_weight=0.5&count_weight=0.5&hide=plpgsql)
