@@ -16,34 +16,20 @@
 
 ## About Me
 
-I'm a Computer Science and Economics student at Northeastern University ('29), based between NYC and Boston. I'm interested in building and using tools where software meets economics and finance.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Man United](https://img.shields.io/badge/Man_United-DA291C?style=for-the-badge)
+<picture><source media="(prefers-color-scheme: dark)" srcset="world/about-dark.svg"><img src="world/about-light.svg" alt="About Issac Ip" width="100%"></picture>
 
 ## Featured Projects
 
-### [Tally](https://github.com/issac-23/tally) ([live demo](https://tally-issac.vercel.app/))
+<p align="center">
+<a href="https://github.com/issac-23/tally"><picture><source media="(prefers-color-scheme: dark)" srcset="world/card-tally-dark.svg"><img src="world/card-tally-light.svg" alt="Tally: savings runway tracker, live demo" width="49%"></picture></a>
+<a href="https://github.com/issac-23/dcf-calculator"><picture><source media="(prefers-color-scheme: dark)" srcset="world/card-dcf-dark.svg"><img src="world/card-dcf-light.svg" alt="DCF Valuation Model, live app" width="49%"></picture></a>
+<a href="https://github.com/issac-23/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="world/card-site-dark.svg"><img src="world/card-site-light.svg" alt="Personal site: a Nintendo DSi home menu" width="49%"></picture></a>
+<a href="https://github.com/issac-23/drift"><picture><source media="(prefers-color-scheme: dark)" srcset="world/card-drift-dark.svg"><img src="world/card-drift-light.svg" alt="drift: floating to-do orb for Windows" width="49%"></picture></a>
+<a href="https://github.com/issac-23/tend"><picture><source media="(prefers-color-scheme: dark)" srcset="world/card-tend-dark.svg"><img src="world/card-tend-light.svg" alt="tend: local-first habit tracker" width="49%"></picture></a>
+<a href="https://github.com/issac-23?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="world/card-more-dark.svg"><img src="world/card-more-light.svg" alt="More repos on GitHub" width="49%"></picture></a>
+</p>
 
-* Shows a chart of your savings over the next year and marks the month you'd run out.
-* Breaks down where your money goes, by category and by store.
-* Built with Next.js, TypeScript, and Supabase.
-
-### [DCF Valuation Model](https://github.com/issac-23/dcf-calculator) ([live app](https://dcf-calculator-issac.streamlit.app/))
-
-* Type in a stock ticker, and it estimates what one share is worth.
-* Uses market data from Yahoo Finance.
-* Built with Python and Streamlit.
-
-### More
-
-- **[Personal site](https://github.com/issac-23/portfolio)** ([live](https://www.issac-ip.com)): a Nintendo DSi home menu with a plain view, live Spotify data, and layout shift held under 0.01 and covered by Playwright.
-- **[drift](https://github.com/issac-23/drift)**: a floating to-do orb for Windows, with a Claude connector for adding tasks from chat.
-- **[tend](https://github.com/issac-23/tend)**: a local-first habit tracker PWA with a weekly reflection chat.
+Live: [Tally](https://tally-issac.vercel.app/) · [DCF Valuation Model](https://dcf-calculator-issac.streamlit.app/) · [issac-ip.com](https://www.issac-ip.com/)
 
 ## Stack
 
@@ -59,14 +45,11 @@ I'm a Computer Science and Economics student at Northeastern University ('29), b
   <img src="world/terrain-light.svg" alt="Contribution terrain: one column of blocks per week" width="100%">
 </picture>
 
-## Outside of Coding and School
-
-* Playing soccer and volleyball
-* Going to the gym
-* Watching Manchester United
-
 ## Everywhere Else
 
-* Portfolio and writing: [issac-ip.com](https://www.issac-ip.com/)
-* Coach Dream It Real Youth Council
-* Fellow at The Opportunity Network
+<p align="center">
+<a href="https://www.issac-ip.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="world/tile-web-dark.svg"><img src="world/tile-web-light.svg" alt="Portfolio and writing: issac-ip.com" width="24%"></picture></a>
+<a href="https://www.linkedin.com/in/issacip1/"><picture><source media="(prefers-color-scheme: dark)" srcset="world/tile-li-dark.svg"><img src="world/tile-li-light.svg" alt="LinkedIn: issacip1" width="24%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="world/tile-dir-dark.svg"><img src="world/tile-dir-light.svg" alt="Coach, Dream It Real Youth Council" width="24%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="world/tile-opp-dark.svg"><img src="world/tile-opp-light.svg" alt="Fellow, The Opportunity Network" width="24%"></picture>
+</p>
